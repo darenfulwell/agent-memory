@@ -5,6 +5,7 @@
 - [User profile](global/user-profile.md) — Daren Fulwell, Field CTO at IP Fabric, interests and working style
 - [Community references](global/reference-communities.md) — NAF Slack, AutoCon, Packet Pushers, Network to Code
 - [Quiz short answers before writing](global/feedback-quiz-short-answers.md) — don't elaborate/infer detail into memory or wiki from a compressed answer; ask first
+- [Socratic challenge calibration](global/feedback-socratic-challenge-calibration.md) — when grilling an idea, target 2-4 questions at the current refined claim, don't treat an illustrative example as load-bearing
 - [Career history](global/user-career-history.md) — full career timeline 1992–present, starting right after his BSc (Manchester Met, Mason Communications, Royal & Sun Alliance, HBOS, BT, VocaLink, Barclays, BT iNet, ANS Group, MAG, IP Fabric roles, #init6), education, and 8 technical certifications (CCIE #20443, CCDE 20150041, AWS/Azure/DevNet), sourced from LinkedIn 2026-11-27
 
 ## projects/
@@ -21,6 +22,7 @@
 - [Wiki-context workflow feedback](projects/llm-wiki/feedback-wiki-context-workflow.md) — run `/wiki-context <topic>` at the start of coding/planning sessions to seed wiki terminology and frameworks
 - [Wiki-context skill workflow](projects/llm-wiki/feedback-wiki-context-workflow.md) — run /wiki-context <topic> before coding/requirements sessions; skill+command both needed; outputs context block + requirements questions
 - [Wiki content ownership](projects/llm-wiki/feedback-wiki-content-ownership.md) — wiki = Daren's personal strategic thinking, not official IP Fabric positions; frame accordingly when citing; only treat as confirmed when explicitly stated
+- [Genesis capture](projects/llm-wiki/feedback-genesis-capture.md) — always add a brief genesis callout in Notes when a page was prompted by a conversation or question that isn't self-evident from the source; captures the why behind the page, not just the what
 - [Podcast-watch transcript fetching](projects/llm-wiki/project-podcast-watch-transcripts.md) — iTunes Lookup API + spoken.md episode ID trick; why full transcripts can't be automated unattended; browser-download workflow for on-demand pulls
 
 ### ipfabric-product
@@ -32,6 +34,11 @@
 - [Continuous discovery initiative](projects/ipfabric-product/project-continuous-discovery.md) — why/architecture, NetBrain/Forward/AIM competitive positioning, live Confluence draft (PM space, page 6519455794, still unpublished)
 - [Partner enrichment reasoning feedback](projects/ipfabric-product/feedback-partner-enrichment-reasoning.md) — check for a live dependency vs. one-time transfer before calling a partner enrichment "coopetition risk"
 - [Interface state architecture feedback](projects/ipfabric-product/feedback-interface-state-architecture.md) — interface operational state (l1/l2) is the protocol-agnostic ground truth for mutation modelling; protocol tables (STP, OSPF adjacencies) are consequences, not the primary signal
+- [Personal vs. product projects feedback](projects/ipfabric-product/feedback-personal-vs-product-projects.md) — Prediction Engine, Segmentation Analysis, and Continuous Discovery are Daren's personal R&D, not shipped IP Fabric product or roadmap; AIM is the exception (real/shipping)
+
+### field-cto-strategy
+
+- [Content strategy status](projects/field-cto-strategy/project-content-strategy-status.md) — Gartner Agentic NetOps MQ config-push exclusion risk, Kathleen's open reservations (Tech Field Day mix, AutoCon), Computacenter Chief Technologist vacancy; full strategy at llm-wiki `field-cto-content-strategy.md`
 
 ### agent-harness
 

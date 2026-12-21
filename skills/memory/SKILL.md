@@ -83,6 +83,15 @@ Follow the schema in the repo's `CLAUDE.md` (which will be loaded as project ins
 
 If a correction or decision supersedes something already in a memory file, update the existing file rather than creating a new one. Check the MEMORY.md index first to see if a relevant file already exists.
 
+## To-do list
+
+`todo.md` in the repo root is Daren's live task list (Now/Next/Later/Done sections) — not a memory type, just a working file, but treat it as always-relevant like `global/`.
+
+- **"What's on my to-do list" / "what do I need to do"** — read `todo.md`, summarize briefly (Now first, then Next, then Later). Don't dump the raw file — this may be heard rather than read if Daren dictated the question.
+- **"Add X to my to-do list"** — append, defaulting to **Now** unless he gives a time horizon ("next week," "later," etc.) — then file under `Next`/`Later`.
+- **"Mark X as done"** — check it off and move to `Done (recent)`, don't delete.
+- **Commit and push immediately after every write** — this file changes constantly and needs to stay in sync across every surface (Claude Code, Cowork, Chat) and machine.
+
 ## Session-start behaviour (proactive offer)
 
 When this skill is installed and a new session begins, Claude should notice the fresh session and offer to load memory context early in the conversation — before diving into whatever the user asked. A light touch: "Want me to load your agent-memory context for this session?" or, if the user's first message gives a clear project signal, just load it and confirm.

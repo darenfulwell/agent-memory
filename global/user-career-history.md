@@ -38,14 +38,13 @@ Sourced directly from Daren's LinkedIn profile (`linkedin.com/in/daren-fulwell`)
 - (LinkedIn lists a third education entry not yet captured — "Show all 3 educations" on the profile)
 
 **Technical certifications (Licenses & certifications, 8 total):**
-- CCIE Enterprise Infrastructure — Cisco — issued Apr 2008, expired Mar 2023 — credential #20443
+- CCIE Enterprise Infrastructure — Cisco — issued Apr 2008, expires Feb 2029 — credential #20443 (LinkedIn shows "expired Mar 2023" — stale; Daren confirmed current expiry is Feb 2029)
 - CCDE (Cisco Certified Design Expert) — Cisco — issued Nov 2015 — credential 20150041
-- Cisco Certified DevNet Associate — issued Nov 2020, expired Nov 2023
+- Cisco Certified DevNet Associate — issued Nov 2020, expires Feb 2029 (LinkedIn shows "expired Nov 2023" — stale; Daren confirmed current expiry is Feb 2029)
 - DevNet Class of 2020 — Cisco — issued Nov 2020
 - AWS Certified Cloud Practitioner — issued Nov 2019, expired Nov 2022
 - Microsoft Certified: Azure Fundamentals — issued Sep 2019
 - AI Solutions on Cisco Infrastructure Essentials — Cisco — issued Feb 2026
-- Guest Appearance — Disruptive LIVE — issued May 2023 (not a technical credential — a media/podcast appearance badge, included since LinkedIn lists it under the same section)
 
 **Volunteering:**
 - Co-Founder, NetworkFreestyle.tech — Dec 2018 – present. Network designers communicate design topics via whiteboard, recorded as video, to provoke wider community discussion.

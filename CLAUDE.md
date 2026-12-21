@@ -8,6 +8,7 @@ Portable, git-based personal memory for working with Claude (or any compatible a
 agent-memory/
 ├── CLAUDE.md              → this file
 ├── MEMORY.md              → index of every memory file, one line each
+├── todo.md                → live Now/Next/Later task list — not a memory type, see below
 ├── global/                → true regardless of project or repo
 │   └── <type>-<slug>.md
 └── projects/
@@ -48,6 +49,17 @@ never copy wiki content into a memory file; memory should point, not duplicate.
 ### `MEMORY.md`
 
 One line per file, under ~150 characters: `- [Title](path/to/file.md) — one-line hook`. Grouped by `global` / `projects/<slug>`. This is an index, not content — never write memory body text directly into it.
+
+## To-do list (`todo.md`)
+
+A live, flat task list — not a memory type, not indexed in `MEMORY.md`, just a working file. Four sections: `Now`, `Next`, `Later`, `Done (recent)`. Checkbox items (`- [ ] text (added YYYY-MM-DD)`).
+
+Respond to these conversationally, in **any** session regardless of which project is active (this is one of the few files that should be treated as always-relevant, like `global/`):
+
+- **"What's on my to-do list" / "what do I need to do"** — read `todo.md`, summarize back briefly (Now items first, then Next, then Later). Don't dump the raw file — give a short, easy-to-follow readback, especially since this may be heard rather than read (voice input).
+- **"Add X to my to-do list"** — append a new item. Default to the **Now** section unless Daren states a time horizon ("next week," "not urgent," "later," etc.) — then file it under `Next` or `Later` accordingly.
+- **"Mark X as done" / "I've done X"** — find the item, check it off (`- [x]`) and move it to `Done (recent)` rather than deleting it. Periodically (when the list gets long), it's fine to clear old done items — ask first.
+- **Commit after every write.** Unlike curated memory files, `todo.md` changes constantly — commit and push immediately after each add/complete so it stays in sync across sessions and machines, same as any other file here. A short message is fine (e.g. `todo: add "..."`).
 
 ## Rules
 

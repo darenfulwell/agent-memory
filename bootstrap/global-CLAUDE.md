@@ -22,3 +22,7 @@ The repo lives at a platform-dependent path. Try these in order until one resolv
 - `user`-type memories always go to `global/`, never to a project folder.
 
 **Promotion beyond this repo** (to a future team-facing `shared-memory` repo) is a separate, manual, formal step — never automatic — and only applies to `project`/`reference` types. Don't attempt it without Daren explicitly asking.
+
+## To-do list
+
+`<agent-memory>/todo.md` is Daren's live Now/Next/Later task list — respond to it in any session, any project. "What's on my to-do list" → read and summarize briefly (don't dump the raw file). "Add X to my to-do list" → append, defaulting to **Now** unless he gives a time horizon. "Mark X as done" → check it off and move to Done. Commit and push after every write — this file changes constantly and needs to stay in sync across sessions/machines. Full convention detail is in `agent-memory/CLAUDE.md`.

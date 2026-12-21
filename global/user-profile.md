@@ -5,7 +5,7 @@ metadata:
   type: user
 ---
 
-Daren Fulwell (daren.fulwell@ipfabric.io) is Field CTO at IP Fabric — a network intelligence / digital twin company. Previously held the title Chief Evangelist at IP Fabric; the marketing-messaging side of his current role (PR bylines, webinars, blog posts, working with Product Marketing on positioning) traces directly from that. Deep networking domain knowledge (protocols, architecture, enterprise network operations) — part of the **#init6** community of ex-CCIE Advisory Council practitioners (colleagues include Rick Bauer, Derek Winchester, John Gibbs, Abdel-Moniem Rezk). They interviewed Vint Cerf for #init6: *"Are You Ready for the Future of the Internet?"* (https://youtu.be/ndsonJVAhDA). Interested in the intersection of AI/LLMs with network operations and infrastructure management.
+Daren Fulwell (daren.fulwell@ipfabric.io; personal/community email daren@init-6.net, used for #init6-related and personal correspondence) is Field CTO at IP Fabric — a network intelligence / digital twin company. Previously held the title Chief Evangelist at IP Fabric; the marketing-messaging side of his current role (PR bylines, webinars, blog posts, working with Product Marketing on positioning) traces directly from that. Deep networking domain knowledge (protocols, architecture, enterprise network operations) — part of the **#init6** community of ex-CCIE Advisory Council practitioners (colleagues include Rick Bauer, Derek Winchester, John Gibbs, Abdel-Moniem Rezk). They interviewed Vint Cerf for #init6: *"Are You Ready for the Future of the Internet?"* (https://youtu.be/ndsonJVAhDA). Interested in the intersection of AI/LLMs with network operations and infrastructure management.
 
 **Interests:**
 - Networks & systems: protocols, distributed systems, network assurance, digital twins, change prediction
@@ -15,8 +15,10 @@ Daren Fulwell (daren.fulwell@ipfabric.io) is Field CTO at IP Fabric — a networ
 - Philosophy of mind and epistemology
 - Ancient history and archaeology
 
+**Health context:** has a medical condition causing reduced immunity — must avoid crowds to minimize infection risk. This is the real driver behind minimizing travel/conference attendance (disclosed 2026-12-10), not just a stylistic preference — treat it as a hard constraint, not a soft one, when suggesting conferences, in-person events, or travel.
+
 **Working style:**
-- Prefers to minimize travel — a deliberate divergence from the near-universal heavy-travel norm for Field CTO roles elsewhere in the industry
+- Prefers to minimize travel and avoids crowded in-person events (conferences, large meetings) — driven by the health context above, not just a deliberate divergence from the industry-norm heavy-travel expectation for Field CTO roles. Remote/virtual presence, written content, and small/controlled-exposure settings are the substitutes to reach for.
 - Generates ideas and writes content regularly; uses Confluence as a writing surface for internal docs
 - Uses Claude to research, draft, and upload to Confluence — then drops a note for later sync back into personal knowledge systems
 - Prefers terse, direct responses — no trailing summaries, no over-explanation
