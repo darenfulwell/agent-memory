@@ -24,6 +24,7 @@
 - [Wiki content ownership](projects/llm-wiki/feedback-wiki-content-ownership.md) — wiki = Daren's personal strategic thinking, not official IP Fabric positions; frame accordingly when citing; only treat as confirmed when explicitly stated
 - [Genesis capture](projects/llm-wiki/feedback-genesis-capture.md) — always add a brief genesis callout in Notes when a page was prompted by a conversation or question that isn't self-evident from the source; captures the why behind the page, not just the what
 - [Podcast-watch transcript fetching](projects/llm-wiki/project-podcast-watch-transcripts.md) — iTunes Lookup API + spoken.md episode ID trick; why full transcripts can't be automated unattended; browser-download workflow for on-demand pulls
+- [Artifact workflow feedback](projects/llm-wiki/feedback-artifact-workflow.md) — Claude Code has no shareable artifact links; use claude.ai web (Chat/Cowork) for those; bridge via MD transcript or Claude Doc
 
 ### ipfabric-product
 
